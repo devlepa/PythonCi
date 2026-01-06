@@ -1,0 +1,15 @@
+cfgv==3.5.0
+distlib==0.4.0
+filelock==3.20.2
+identify==2.6.15
+iniconfig==2.3.0
+nodeenv==1.10.0
+packaging==25.0
+platformdirs==4.5.1
+pluggy==1.6.0
+pre_commit==4.5.1
+Pygments==2.19.2
+pytest==9.0.2
+PyYAML==6.0.3
+ruff==0.14.10
+virtualenv==20.35.4

@@ -1,0 +1,6 @@
+repos:
+- repo https://github.com/devlepa/PythonCi
+  rev: v0.0.277
+  hooks:
+    - id: ruff
+      args: ["--fix"]
